@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "batteryswap-lab"
+version = "0.1.0"
+description = "Exact small-scale laboratory for learned wait predictions at battery swap stations (arXiv:2612.31238)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["batteryswap_lab"]
